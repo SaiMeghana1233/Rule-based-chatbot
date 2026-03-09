@@ -1,0 +1,28 @@
+2026-03-09 11:45:51.774887 User: hello
+2026-03-09 11:45:51.774887 Bot: Hello! How can I help you?
+2026-03-09 11:46:03.863916 User: ai
+2026-03-09 11:46:03.863916 Bot: Artificial Intelligence is the simulation of human intelligence by machines.
+2026-03-09 11:46:26.062040 User: i got it
+2026-03-09 11:46:26.062040 Bot: Sorry, I didn't understand that.
+2026-03-09 11:46:55.984391 User: hello
+2026-03-09 11:46:55.984391 Bot: Hello! How can I help you?
+2026-03-09 11:46:59.173775 User: ai
+2026-03-09 11:46:59.173775 Bot: Artificial Intelligence is the simulation of human intelligence by machines.
+2026-03-09 11:48:15.778529 User: python
+2026-03-09 11:48:15.778529 Bot: Python is a popular programming language used for AI, web development, and data science.
+2026-03-09 11:48:21.276002 User: ml
+2026-03-09 11:48:21.276002 Bot: Machine Learning is a subset of AI that allows computers to learn from data.
+2026-03-09 11:48:25.895135 User: exit
+2026-03-09 11:48:25.895135 Bot: Goodbye!
+2026-03-09 12:05:33.895524 User: hello
+2026-03-09 12:05:33.895524 Bot: Hello! How can I help you?
+2026-03-09 12:05:35.912905 User: ai
+2026-03-09 12:05:35.912905 Bot: Artificial Intelligence is the simulation of human intelligence by machines.
+2026-03-09 12:05:37.624398 User: ml
+2026-03-09 12:05:37.624398 Bot: Machine Learning is a subset of AI that allows computers to learn from data.
+2026-03-09 12:05:40.428378 User: python
+2026-03-09 12:05:40.428378 Bot: Python is a popular programming language used for AI, web development, and data science.
+2026-03-09 12:05:49.851394 User: how are you
+2026-03-09 12:05:49.851394 Bot: I'm just a chatbot, but I'm doing great!
+2026-03-09 12:06:01.573041 User: exit
+2026-03-09 12:06:01.573041 Bot: Goodbye!
